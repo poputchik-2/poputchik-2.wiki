@@ -5,3 +5,5 @@
 2. Рабочий телеграм: https://t.me/sanyuchilas
 3. Рабочий номер телефона: +7 (906) 051-84-87
 4. GitHub: https://github.com/sanyuchilas
+# Ссылки
+1. Miro - comment access: https://miro.com/welcomeonboard/UWNmTUg1MFFhVU13SUczZWJUbjdRZHZOZnhrcXdqbFpZT1h6U0ZoVG41eUNpQWNrNVJwY1Q4UXRuVEtpbnk5T3wzNDU4NzY0NTc0NDA3NTA4MzcxfDI=?share_link_id=786881560764
