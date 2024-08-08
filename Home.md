@@ -5,6 +5,7 @@
 2. Рабочий телеграм: https://t.me/sanyuchilas
 3. GitHub: https://github.com/sanyuchilas
 ## Влад Чубаров
+ф
 ## Рома Галицкий
 ## Саша Крюков
 # Ссылки
