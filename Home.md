@@ -3,7 +3,9 @@
 ![avatar](https://github.com/user-attachments/assets/707cb53c-64c2-4b1d-8c05-c7bb1dddf26d)
 1. Рабочая почта: sandushnilas@gmail.com
 2. Рабочий телеграм: https://t.me/sanyuchilas
-3. Рабочий номер телефона: +7 (906) 051-84-87
-4. GitHub: https://github.com/sanyuchilas
+3. GitHub: https://github.com/sanyuchilas
+## Влад Чубаров
+## Рома Галицкий
+## Саша Крюков
 # Ссылки
 1. Miro - comment access: https://miro.com/welcomeonboard/UWNmTUg1MFFhVU13SUczZWJUbjdRZHZOZnhrcXdqbFpZT1h6U0ZoVG41eUNpQWNrNVJwY1Q4UXRuVEtpbnk5T3wzNDU4NzY0NTc0NDA3NTA4MzcxfDI=?share_link_id=786881560764
