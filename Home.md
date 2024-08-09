@@ -13,7 +13,7 @@
 2. Рабочий телеграм: 
 3. GitHub: https://github.com/Detribes
 ## Саша Крюков
-1. Рабоча почта: 
+1. Рабочая почта: a.s.kryukow@gmail.com 
 2. Рабочий телеграм:
 3. GitHub: https://github.com/svezhest
 # Ссылки
