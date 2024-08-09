@@ -8,6 +8,8 @@
 3. GitHub: https://github.com/machere13
 ## Рома Галиновский
 1. Рабочая почта: roman.galinovski@gmail.com
+2. Рабочий телеграм: 
+3. https://github.com/Detribes
 ## Саша Крюков
 # Ссылки
 1. Miro - comment access: https://miro.com/welcomeonboard/UWNmTUg1MFFhVU13SUczZWJUbjdRZHZOZnhrcXdqbFpZT1h6U0ZoVG41eUNpQWNrNVJwY1Q4UXRuVEtpbnk5T3wzNDU4NzY0NTc0NDA3NTA4MzcxfDI=?share_link_id=786881560764
