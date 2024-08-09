@@ -5,6 +5,7 @@
 2. Рабочий телеграм: https://t.me/sanyuchilas
 3. GitHub: https://github.com/sanyuchilas
 ## Влад Чубаров
+3. GitHub: https://github.com/machere13
 ## Рома Галиновский
 1. Рабочая почта: roman.galinovski@gmail.com
 ## Саша Крюков
