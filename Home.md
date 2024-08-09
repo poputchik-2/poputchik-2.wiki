@@ -6,7 +6,7 @@
 3. GitHub: https://github.com/sanyuchilas
 ## Влад Чубаров
 1. Рабочая почта: vladislav.chubarov13@mail.ru
-2. Рабочий телеграм: @amvdpu
+2. Рабочий телеграм: https://t.me/amvdpu
 3. GitHub: https://github.com/machere13
 ## Рома Галиновский
 1. Рабочая почта: roman.galinovski@gmail.com
