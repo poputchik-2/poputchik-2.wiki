@@ -1,6 +1,6 @@
 # Команда
 ## Саша Кейер
-![avatar](https://github.com/user-attachments/assets/707cb53c-64c2-4b1d-8c05-c7bb1dddf26d)
+![IMG_20230611_092015_782](https://github.com/user-attachments/assets/a9824acf-4107-412d-b26f-b0c8ebfeb5ad)
 1. Рабочая почта: sandushnilas@gmail.com
 2. Рабочий телеграм: https://t.me/sanyuchilas
 3. GitHub: https://github.com/sanyuchilas
