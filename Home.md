@@ -5,15 +5,15 @@
 2. Рабочий телеграм: https://t.me/sanyuchilas
 3. GitHub: https://github.com/sanyuchilas
 ## Влад Чубаров
-1. Рабочая почта: 
-2. Рабочий телеграм: 
+1. Рабочая почта: vladislav.chubarov13@mail.ru
+2. Рабочий телеграм: @amvdpu
 3. GitHub: https://github.com/machere13
 ## Рома Галиновский
 1. Рабочая почта: roman.galinovski@gmail.com
 2. Рабочий телеграм: 
 3. GitHub: https://github.com/Detribes
 ## Саша Крюков
-1. Рабочая почта: a.s.kryukow@gmail.com 
+1. Рабоча почта: 
 2. Рабочий телеграм:
 3. GitHub: https://github.com/svezhest
 # Ссылки
